@@ -1,0 +1,24 @@
+{
+  "sponsors": [
+    {
+      "name": "Qzone Pool & Sports Bar",
+      "logo": "/img/qzone.png",
+      "link": ""
+    },
+    {
+      "name": "White Lily Studio",
+      "logo": "/img/white-lily.png",
+      "link": "https://www.instagram.com/whitelilystudio_penrith/"
+    },
+    {
+      "name": "New Golden City Chinese Takeaway",
+      "logo": "/img/new-golden-city.jpg",
+      "link": "https://goldencitycarlisle.co.uk/"
+    },
+    {
+      "name": "RUN Carlisle 10k & Half Marathon",
+      "logo": "/img/run-carlisle.png",
+      "link": ""
+    }
+  ]
+}

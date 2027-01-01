@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carlisle Blackball League</title>
+<meta name="description" content="Carlisle Blackball League (CBL): league table, fixtures, results, teams, knockout cups and competitions. Tuesday nights, 7:45pm.">
+<link rel="icon" href="/img/cbl-logo.png">
+<link rel="stylesheet" href="/assets/site.css">
+<!-- All words, scores, pictures and colours are edited at /admin — not in this file. -->
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hero">
+  <div class="wrap">
+    <img class="logo" id="s-logo" src="/img/cbl-logo.png" alt="Carlisle Blackball League logo" width="176" height="149">
+    <div class="banner">
+      <h1 id="s-title">CARLISLE BLACKBALL LEAGUE</h1>
+      <p id="s-web">www.carlisleblackballleague.com</p>
+    </div>
+    <img class="qz" id="s-rlogo" src="/img/qzone.png" alt="" width="340" height="275">
+    <a class="fbbtn fb-link" href="https://www.facebook.com/groups/1841114059333564" rel="noopener"><img src="/img/facebook.png" alt="" width="96" height="96"><span>CBL Facebook Page</span></a>
+  </div>
+</header>
+
+<nav aria-label="Main"><div class="scroll"><ul id="nav"></ul></div></nav>
+
+<main id="main" tabindex="-1">
+<p class="loading band" id="loading">Loading…</p>
+
+<!-- HOME -->
+<div class="view" id="v-home" hidden>
+  <section class="band">
+    <div class="wrap welcome">
+      <div class="side">
+        <img class="s-logo2" src="/img/cbl-logo.png" alt="" width="176" height="149">
+        <a class="sbtn" href="#table">League Table</a>
+        <a class="sbtn" href="#team-ko">Team KO</a>
+        <a class="sbtn" href="#fixtures">Results</a>
+        <a class="sbtn" href="#singles-ko">Singles KO</a>
+        <a class="sbtn" href="#doubles-ko">Doubles KO</a>
+        <a class="sbtn" href="#three-man">CBL 3-Man</a>
+        <a class="sbtn" href="#competitions">Gold/Silver Series</a>
+      </div>
+      <div class="wtext"><h2 id="w-head"></h2><div id="w-text"></div></div>
+      <div class="upc"><h2 id="u-head"></h2><img id="u-img" alt="" width="900" height="560"></div>
+    </div>
+  </section>
+  <section class="band dk">
+    <div class="wrap rf">
+      <div><h2>Latest Results:</h2><div id="h-latest"></div><p class="more"><a href="#fixtures">All results</a></p></div>
+      <img class="qz" id="rf-logo" alt="" width="340" height="275">
+      <div><h2>Upcoming Fixtures:</h2><div id="h-next"></div><p class="more"><a href="#fixtures">All fixtures</a></p></div>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap">
+      <h2>League Table</h2>
+      <div class="scroll"><table id="h-table"></table></div>
+      <p class="more"><a href="#table">Full league table</a></p>
+    </div>
+  </section>
+</div>
+
+<!-- TABLE -->
+<section class="view band" id="v-table" hidden><div class="wrap">
+  <h2><span class="season"></span> League Table</h2>
+  <p class="lede" id="t-lede"></p>
+  <div class="scroll"><table id="t-full"></table></div>
+  <p class="note" style="margin-top:12px;text-align:center" id="t-rule"></p>
+  <div class="grid2" style="margin-top:28px">
+    <div class="card"><h3>8-Ball Clearances</h3><ul class="bars" id="clear"></ul></div>
+    <div class="card" style="text-align:center"><h3>Previous Champions</h3><p style="font-size:32px;color:#fff;margin:6px 0" id="prev-ch"></p><p class="note" style="margin:0" id="prev-note"></p></div>
+  </div>
+</div></section>
+
+<!-- FIXTURES & RESULTS -->
+<section class="view band" id="v-fixtures" hidden><div class="wrap">
+  <h2>CBL <span class="season"></span> Fixtures &amp; Results</h2>
+  <div class="filter">
+    <label for="f-team">Show matches for</label>
+    <select id="f-team"><option value="">All teams</option></select>
+    <label for="f-show">and</label>
+    <select id="f-show"><option value="all">all weeks</option><option value="played">results only</option><option value="todo">fixtures still to play</option></select>
+  </div>
+  <div class="weeks" id="weeks"></div>
+</div></section>
+
+<!-- TEAMS -->
+<section class="view band" id="v-teams" hidden><div class="wrap">
+  <h2><span class="season"></span> Teams &amp; Captains</h2>
+  <p class="lede">Choose a team to see its record, fixtures and results.</p>
+  <div class="teams" id="teams"></div>
+</div></section>
+
+<section class="view band" id="v-team" hidden><div class="wrap" id="team-body"></div></section>
+
+<!-- KNOCKOUTS -->
+<section class="view band" id="v-knockouts" hidden><div class="wrap">
+  <h2>CBL Knockout Cups <span class="season"></span></h2>
+  <p class="lede">Go to: <a href="#team-ko">Team KO</a> · <a href="#singles-ko">Singles KO</a> · <a href="#doubles-ko">Doubles KO</a></p>
+  <div id="ko"></div>
+</div></section>
+
+<!-- COMPETITIONS -->
+<section class="view band" id="v-competitions" hidden><div class="wrap">
+  <h2 id="c-head"></h2>
+  <p class="lede" id="c-intro"></p>
+  <div class="grid2">
+    <div class="card"><h3>Gold Event Standings <small class="c-note"></small></h3><ul class="bars" id="gold"></ul></div>
+    <div class="card"><h3>Silver Event Standings <small class="c-note"></small></h3><ul class="bars" id="silver"></ul></div>
+  </div>
+  <div class="grid2" style="margin-top:24px">
+    <div class="card"><h3>Qualifying Points</h3><ul class="bars" id="pts"></ul></div>
+    <div class="card"><h3>Event Dates</h3><ul class="games" id="dates"></ul></div>
+  </div>
+</div></section>
+
+<!-- 3-MAN -->
+<section class="view band" id="v-three-man" hidden><div class="wrap">
+  <h2>CBL 3-Man Competition</h2>
+  <p class="lede" id="m-intro"></p>
+  <div class="grid2">
+    <div class="card">
+      <h3 id="m-next"></h3>
+      <p id="m-details"></p>
+      <h3>Format</h3>
+      <ul style="margin:0" id="m-format"></ul>
+    </div>
+    <div class="card"><h3>Champions</h3><ul class="games" id="tm"></ul></div>
+  </div>
+</div></section>
+
+<!-- HONOURS -->
+<section class="view band" id="v-honours" hidden><div class="wrap">
+  <h2>CBL Roll Of Honour</h2>
+  <p class="lede" id="hon-intro"></p>
+  <div class="hon" id="hon"></div>
+  <h2 style="margin-top:36px">Past Winners</h2>
+  <div class="past" id="past"></div>
+</div></section>
+
+<!-- CONTACT -->
+<section class="view band" id="v-contact" hidden><div class="wrap">
+  <h2>Contact Us</h2>
+  <div class="grid2" style="max-width:800px;margin:0 auto;text-align:center">
+    <div class="card" id="officers"></div>
+    <div class="card">
+      <h3 id="venue"></h3>
+      <p class="addr" id="addr"></p>
+      <p>Phone: <a id="phone"></a></p>
+      <p style="margin:0"><a class="fb-link" rel="noopener">CBL Facebook Page</a></p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band dk" id="spons-band" hidden>
+  <div class="wrap"><div class="spons" id="spons" aria-label="Sponsors"></div></div>
+</section>
+</main>
+
+<footer>
+  <p><span id="foot"></span> · <span id="upd"></span></p>
+  <a class="fb-link" rel="noopener" aria-label="CBL Facebook Page"><img src="/img/facebook.png" alt="" width="96" height="96"></a>
+</footer>
+
+<script src="/assets/site.js"></script>
+</body>
+</html>

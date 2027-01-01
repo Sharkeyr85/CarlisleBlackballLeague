@@ -1,0 +1,250 @@
+# ---------------------------------------------------------------
+# CBL website editor settings.
+# The ONE line you must change: put the GitHub username and the
+# repository name after "repo:" (for example  cblpool/cbl-website).
+# ---------------------------------------------------------------
+backend:
+  name: github
+  repo: GITHUB-USERNAME/cbl-website
+  branch: main
+  commit_messages:
+    update: "Update {{collection}} “{{slug}}”"
+
+local_backend: true          # only used when testing on a computer; harmless online
+site_url: https://carlisleblackballleague.com
+display_url: https://carlisleblackballleague.com
+logo_url: /img/cbl-logo.png
+locale: en
+
+media_folder: img/uploads    # photos and logos you upload are stored here
+public_folder: /img/uploads
+
+collections:
+  - name: league
+    label: League
+    editor: {preview: false}
+    files:
+
+      # ------------------------------------------------ RESULTS
+      - name: fixtures
+        label: "Scores, fixtures & results"
+        file: content/fixtures.json
+        description: >
+          Open a game week, type each score like 6-4 (or P-P if postponed) and press Publish.
+          The league table, home page and team pages update by themselves.
+        fields:
+          - label: Game weeks
+            name: weeks
+            widget: list
+            collapsed: true
+            summary: "Week {{fields.week}} — {{fields.date}}"
+            add_to_top: false
+            fields:
+              - {label: Week number, name: week, widget: number, value_type: int, min: 1}
+              - {label: Date, name: date, widget: datetime, format: "YYYY-MM-DD", date_format: "DD/MM/YYYY", time_format: false, picker_utc: true}
+              - {label: Start time, name: time, widget: string, default: "19:45", required: false}
+              - label: Matches
+                name: games
+                widget: list
+                collapsed: false
+                summary: "{{fields.home}}  {{fields.score}}  {{fields.away}}"
+                fields:
+                  - {label: Home team, name: home, widget: relation, collection: league, file: teams, search_fields: ["teams.*.name"], value_field: "teams.*.name", display_fields: ["teams.*.name"]}
+                  - {label: Away team, name: away, widget: relation, collection: league, file: teams, search_fields: ["teams.*.name"], value_field: "teams.*.name", display_fields: ["teams.*.name"]}
+                  - label: Score
+                    name: score
+                    widget: string
+                    required: false
+                    hint: "Home score first, e.g. 6-4. Leave empty if not played yet. P-P = postponed."
+                    pattern: ['^\s*(\d+\s*-\s*\d+|[Pp]\s*-\s*[Pp])?\s*$', "Type the score like 6-4, or P-P"]
+
+      # ------------------------------------------------ TEAMS
+      - name: teams
+        label: "Teams & captains"
+        file: content/teams.json
+        description: "Team names here are the ones you pick from when entering fixtures. If you rename a team, also re-pick it in its fixtures."
+        fields:
+          - label: Teams
+            name: teams
+            widget: list
+            summary: "{{fields.name}} — {{fields.captain}}"
+            fields:
+              - {label: Team name, name: name, widget: string}
+              - {label: Captain, name: captain, widget: string, required: false}
+
+      # ------------------------------------------------ KNOCKOUTS
+      - name: knockouts
+        label: "Knockout cups"
+        file: content/knockouts.json
+        fields:
+          - label: Team KO
+            name: team_ko
+            widget: object
+            collapsed: true
+            fields:
+              - {label: Name, name: name, widget: string, default: "Team KO"}
+              - {label: Current holders, name: holder, widget: string, required: false}
+              - {label: Rules / note, name: note, widget: text, required: false}
+              - label: Groups
+                name: groups
+                widget: list
+                collapsed: true
+                summary: "{{fields.name}}"
+                fields:
+                  - {label: Group name, name: name, widget: string}
+                  - label: Rounds
+                    name: rounds
+                    widget: list
+                    summary: "{{fields.label}}"
+                    fields:
+                      - {label: Round / date, name: label, widget: string}
+                      - label: Matches
+                        name: games
+                        widget: list
+                        summary: "{{fields.home}}  {{fields.score}}  {{fields.away}}"
+                        fields: &ko_game
+                          - {label: Home, name: home, widget: string}
+                          - {label: Away, name: away, widget: string}
+                          - {label: Score, name: score, widget: string, required: false, hint: "e.g. 5-3. Leave empty if not played. P-P = postponed."}
+          - label: Cups (Singles, Doubles and any others)
+            name: cups
+            widget: list
+            collapsed: true
+            summary: "{{fields.name}}"
+            fields:
+              - {label: Cup name, name: name, widget: string, hint: "Keep the words Singles / Doubles in the name so the home page buttons find them."}
+              - {label: Current holder(s), name: holder, widget: string, required: false}
+              - label: Rounds
+                name: rounds
+                widget: list
+                collapsed: true
+                summary: "{{fields.title}}"
+                fields:
+                  - {label: Round name, name: title, widget: string}
+                  - {label: Note (format, play-by date), name: note, widget: string, required: false}
+                  - {label: Matches, name: games, widget: list, summary: "{{fields.home}}  {{fields.score}}  {{fields.away}}", fields: *ko_game}
+
+      # ------------------------------------------------ SPONSORS
+      - name: sponsors
+        label: "Sponsors"
+        file: content/sponsors.json
+        description: "Logos shown at the bottom of every page. Drag to change the order."
+        fields:
+          - label: Sponsors
+            name: sponsors
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - {label: Sponsor name, name: name, widget: string}
+              - {label: Logo, name: logo, widget: image, required: false, choose_url: false}
+              - {label: Website or Facebook link, name: link, widget: string, required: false, hint: "Optional. Must start with https://"}
+
+      # ------------------------------------------------ HONOURS
+      - name: honours
+        label: "Roll of honour & winners' photos"
+        file: content/honours.json
+        fields:
+          - {label: Intro line, name: intro, widget: string, required: false}
+          - label: Current champions
+            name: current
+            widget: list
+            summary: "{{fields.title}}: {{fields.winner}}"
+            fields:
+              - {label: Title, name: title, widget: string}
+              - {label: Winner(s), name: winner, widget: string}
+              - {label: Photo, name: photo, widget: image, required: false, choose_url: false}
+          - label: Past winners
+            name: past
+            widget: list
+            summary: "{{fields.season}} {{fields.title}}: {{fields.winner}}"
+            hint: "Add a new entry for each past winner. Photos are optional."
+            fields:
+              - {label: Season or year, name: season, widget: string}
+              - {label: Title, name: title, widget: string}
+              - {label: Winner(s), name: winner, widget: string}
+              - {label: Photo, name: photo, widget: image, required: false, choose_url: false}
+          - {label: Previous season's league champions, name: previous_champions, widget: string, required: false}
+          - {label: Note under previous champions, name: previous_champions_note, widget: string, required: false}
+          - label: 8-ball clearances (season totals)
+            name: clearances
+            widget: list
+            summary: "{{fields.season}}: {{fields.total}}"
+            fields:
+              - {label: Season, name: season, widget: string}
+              - {label: Total, name: total, widget: number, value_type: int, min: 0}
+
+      # ------------------------------------------------ COMPETITIONS
+      - name: competitions
+        label: "Gold/Silver Series"
+        file: content/competitions.json
+        fields:
+          - {label: Heading, name: heading, widget: string}
+          - {label: Introduction, name: intro, widget: text}
+          - {label: Note beside standings, name: standings_note, widget: string, required: false}
+          - {label: Gold standings, name: gold, widget: list, summary: "{{fields.name}} – {{fields.points}}", fields: [{label: Player, name: name, widget: string}, {label: Points, name: points, widget: number, value_type: int}]}
+          - {label: Silver standings, name: silver, widget: list, summary: "{{fields.name}} – {{fields.points}}", fields: [{label: Player, name: name, widget: string}, {label: Points, name: points, widget: number, value_type: int}]}
+          - {label: Qualifying points, name: points, widget: list, summary: "{{fields.place}} – {{fields.points}}", fields: [{label: Place, name: place, widget: string}, {label: Points, name: points, widget: number, value_type: int}]}
+          - {label: Event dates, name: dates, widget: list, summary: "{{fields.event}}: {{fields.date}}", fields: [{label: Event, name: event, widget: string}, {label: Date, name: date, widget: string}]}
+
+      # ------------------------------------------------ 3-MAN
+      - name: three_man
+        label: "CBL 3-Man Comp"
+        file: content/three_man.json
+        fields:
+          - {label: Introduction, name: intro, widget: text}
+          - {label: Next event, name: next_event, widget: string}
+          - {label: Note under next event, name: next_event_note, widget: string, required: false}
+          - {label: Entry details, name: details, widget: text}
+          - {label: Format (one line each), name: format, widget: list, field: {label: Line, name: line, widget: string}}
+          - {label: Champions, name: champions, widget: list, summary: "{{fields.year}}: {{fields.players}}", fields: [{label: Year, name: year, widget: string}, {label: Players, name: players, widget: string}]}
+
+      # ------------------------------------------------ CONTACT
+      - name: contact
+        label: "Contact details"
+        file: content/contact.json
+        fields:
+          - {label: League officers, name: officers, widget: list, summary: "{{fields.role}}: {{fields.name}}", fields: [{label: Role, name: role, widget: string}, {label: Name, name: name, widget: string}]}
+          - {label: Venue name, name: venue_name, widget: string}
+          - {label: Address, name: address, widget: text}
+          - {label: Phone, name: phone, widget: string}
+
+  - name: site
+    label: Website look
+    editor: {preview: false}
+    files:
+      - name: settings
+        label: "Look, logos, colours & home page words"
+        file: content/settings.json
+        description: "Change pictures, colours, fonts and the words on the home page. New season? Update the season and the 'last updated' date here."
+        fields:
+          - {label: Season, name: season, widget: string, hint: "e.g. 2027/28"}
+          - {label: Last updated, name: last_updated, widget: string, hint: "Shown in the footer, e.g. 15 December 2026"}
+          - {label: Points for a win, name: points_win, widget: number, value_type: int}
+          - {label: Points for a draw, name: points_draw, widget: number, value_type: int}
+          - {label: Points for a loss, name: points_loss, widget: number, value_type: int}
+          - {label: Big title, name: title, widget: string}
+          - {label: Line under the title, name: web_address, widget: string}
+          - {label: Facebook link, name: facebook_url, widget: string, required: false}
+          - {label: League logo, name: logo, widget: image, choose_url: false}
+          - {label: Header background photo, name: header_photo, widget: image, choose_url: false, hint: "A wide photo works best."}
+          - {label: Logo on the right of the header, name: header_right_logo, widget: image, required: false, choose_url: false}
+          - {label: Name of that logo (for blind visitors), name: header_right_logo_alt, widget: string, required: false}
+          - {label: Picture beside the latest results, name: results_side_logo, widget: image, required: false, choose_url: false}
+          - label: Colours
+            name: colours
+            widget: object
+            collapsed: true
+            fields:
+              - {label: Gold (buttons and lines), name: gold, widget: color}
+              - {label: Gold text (headings and links), name: gold_text, widget: color}
+              - {label: Main text, name: text, widget: color}
+              - {label: Grey panels, name: panel, widget: color}
+              - {label: Dark panels, name: dark_panel, widget: color}
+              - {label: Footer bar, name: footer, widget: color}
+          - {label: Font, name: font, widget: select, options: ["Times New Roman", "Georgia", "Arial", "Verdana", "Trebuchet"]}
+          - {label: Welcome heading, name: welcome_heading, widget: string}
+          - {label: Welcome text (one paragraph each), name: welcome_text, widget: list, field: {label: Paragraph, name: paragraph, widget: text}}
+          - {label: Upcoming competitions heading, name: upcoming_heading, widget: string}
+          - {label: Upcoming competitions poster, name: upcoming_poster, widget: image, required: false, choose_url: false}
+          - {label: What the poster says (for blind visitors), name: upcoming_poster_alt, widget: text, required: false}
+          - {label: Footer text, name: footer_text, widget: string}
