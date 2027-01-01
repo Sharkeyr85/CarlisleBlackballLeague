@@ -1,7 +1,7 @@
 {
   "season": "2026/27",
   "last_updated": "15 December 2026",
-  "points_win": 2,
+  "points_win": 3,
   "points_draw": 1,
   "points_loss": 0,
   "title": "CARLISLE BLACKBALL LEAGUE",
@@ -11,6 +11,7 @@
   "header_photo": "/img/hero.jpg",
   "header_right_logo": "/img/qzone.png",
   "header_right_logo_alt": "Qzone Pool & Sports Bar",
+  "results_side_logo": "/img/qzone.png",
   "colours": {
     "gold": "#aa9550",
     "gold_text": "#d8c074",
@@ -32,6 +33,5 @@
   "upcoming_heading": "Upcoming Competitions",
   "upcoming_poster": "/img/registration-2026-27.jpg",
   "upcoming_poster_alt": "Carlisle Blackball League 2026-2027: team registration open. Tuesday nights, 4-man teams, 7:45pm start, no league fees.",
-  "results_side_logo": "/img/qzone.png",
   "footer_text": "© 2026/27 Carlisle BlackBall League. Sponsored by Qzone, White Lily Studios, New Golden City and RUN Carlisle"
 }
