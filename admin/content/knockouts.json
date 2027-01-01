@@ -1,0 +1,732 @@
+{
+  "team_ko": {
+    "name": "Team KO",
+    "holder": "Qzone Squares",
+    "note": "All KO matches played best of 16, first to 9 frames wins. In the event of an 8-8 draw the winner is decided by a blackball shootout.",
+    "groups": [
+      {
+        "name": "Group A",
+        "rounds": [
+          {
+            "label": "Week 1 - 24th November",
+            "games": [
+              {
+                "home": "Whackers",
+                "away": "Tankers",
+                "score": "13-3"
+              },
+              {
+                "home": "Bar 32",
+                "away": "Beez",
+                "score": "4-12"
+              }
+            ]
+          },
+          {
+            "label": "Week 2 - 12th January",
+            "games": [
+              {
+                "home": "Tankers",
+                "away": "Bar 32",
+                "score": ""
+              },
+              {
+                "home": "Beez",
+                "away": "Whackers",
+                "score": ""
+              }
+            ]
+          },
+          {
+            "label": "Week 3 - 23rd February",
+            "games": [
+              {
+                "home": "Whackers",
+                "away": "Bar 32",
+                "score": ""
+              },
+              {
+                "home": "Beez",
+                "away": "Tankers",
+                "score": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Group B",
+        "rounds": [
+          {
+            "label": "Week 1 - 24th November",
+            "games": [
+              {
+                "home": "Pensioners",
+                "away": "Rattled",
+                "score": "13-3"
+              },
+              {
+                "home": "Pounders",
+                "away": "Rocks",
+                "score": "5-11"
+              }
+            ]
+          },
+          {
+            "label": "Week 2 - 12th January",
+            "games": [
+              {
+                "home": "Rattled",
+                "away": "Pounders",
+                "score": ""
+              },
+              {
+                "home": "Rocks",
+                "away": "Pensioners",
+                "score": ""
+              }
+            ]
+          },
+          {
+            "label": "Week 3 - 23rd February",
+            "games": [
+              {
+                "home": "Pensioners",
+                "away": "Pounders",
+                "score": ""
+              },
+              {
+                "home": "Rocks",
+                "away": "Rattled",
+                "score": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Group C",
+        "rounds": [
+          {
+            "label": "Week 1 - 24th November",
+            "games": [
+              {
+                "home": "Qzonians",
+                "away": "Mutants",
+                "score": "P-P"
+              },
+              {
+                "home": "Cardinals",
+                "away": "Archers",
+                "score": "4-12"
+              }
+            ]
+          },
+          {
+            "label": "Week 2 - 12th January",
+            "games": [
+              {
+                "home": "Cardinals",
+                "away": "Mutants",
+                "score": ""
+              },
+              {
+                "home": "Qzonians",
+                "away": "Archers",
+                "score": ""
+              }
+            ]
+          },
+          {
+            "label": "Week 3 - 23rd February",
+            "games": [
+              {
+                "home": "Qzonians",
+                "away": "Cardinals",
+                "score": ""
+              },
+              {
+                "home": "Archers",
+                "away": "Mutants",
+                "score": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Group D",
+        "rounds": [
+          {
+            "label": "Week 1 - 24th November",
+            "games": [
+              {
+                "home": "Squares",
+                "away": "Comets",
+                "score": "11-5"
+              },
+              {
+                "home": "DHCC",
+                "away": "Pirates",
+                "score": "7-9"
+              }
+            ]
+          },
+          {
+            "label": "Week 2 - 12th January",
+            "games": [
+              {
+                "home": "Comets",
+                "away": "DHCC",
+                "score": ""
+              },
+              {
+                "home": "Pirates",
+                "away": "Squares",
+                "score": ""
+              }
+            ]
+          },
+          {
+            "label": "Week 3 - 23rd February",
+            "games": [
+              {
+                "home": "Squares",
+                "away": "DHCC",
+                "score": ""
+              },
+              {
+                "home": "Pirates",
+                "away": "Comets",
+                "score": ""
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cups": [
+    {
+      "name": "Singles KO",
+      "holder": "Mike Nixon",
+      "rounds": [
+        {
+          "title": "Preliminary round",
+          "note": "Best of 9 · play by 15 Dec 2026 · mutual contact",
+          "games": [
+            {
+              "home": "Richard Lambert",
+              "away": "Dan Ingham",
+              "score": ""
+            },
+            {
+              "home": "Trevor Taylor",
+              "away": "Mark Knowles",
+              "score": "1-5"
+            },
+            {
+              "home": "Daniel Gawith",
+              "away": "Carl Watson",
+              "score": ""
+            },
+            {
+              "home": "Thomas Wootten",
+              "away": "Katie Thomson",
+              "score": "5-1"
+            },
+            {
+              "home": "Chris Forrester",
+              "away": "Ken Taylor",
+              "score": "5-3"
+            },
+            {
+              "home": "Adam TZ Teasdale",
+              "away": "Jack Henderson",
+              "score": ""
+            },
+            {
+              "home": "Justin Rome",
+              "away": "Adam Bee",
+              "score": "3-5"
+            },
+            {
+              "home": "Ben Livesey",
+              "away": "Martin Grant",
+              "score": "5-2"
+            },
+            {
+              "home": "Marcin Mielczarek",
+              "away": "Peter Read",
+              "score": "1-5"
+            },
+            {
+              "home": "Aaron Roberts",
+              "away": "Rory Brisby",
+              "score": ""
+            },
+            {
+              "home": "Ben Irving",
+              "away": "Connor Gowing",
+              "score": "5-2"
+            },
+            {
+              "home": "Gary Bauld",
+              "away": "Daniel Dodds",
+              "score": ""
+            },
+            {
+              "home": "Sam Henderson",
+              "away": "Andrew Corrieri",
+              "score": "4-5"
+            },
+            {
+              "home": "Aiden McRoy",
+              "away": "Haikal Mandao",
+              "score": "1-5"
+            },
+            {
+              "home": "Tucker Forster",
+              "away": "Martin Bell",
+              "score": "5-2"
+            },
+            {
+              "home": "Andy Bell",
+              "away": "Jhon Mike Esteban",
+              "score": "5-0"
+            },
+            {
+              "home": "Russell Samuel",
+              "away": "Yarn Ballard",
+              "score": ""
+            },
+            {
+              "home": "Lee James Blythe",
+              "away": "Richard Wakefield",
+              "score": ""
+            },
+            {
+              "home": "Kieran Mason",
+              "away": "Owen Bruce",
+              "score": ""
+            },
+            {
+              "home": "Kallum Hunt",
+              "away": "Aaron Cleasby",
+              "score": "5-2"
+            },
+            {
+              "home": "Stuart Krause",
+              "away": "Daniel Caine",
+              "score": "5-2"
+            },
+            {
+              "home": "Arran Ewings",
+              "away": "Neil Emmerson",
+              "score": "5-1"
+            },
+            {
+              "home": "Lee Baldotto",
+              "away": "Jonny Gawith",
+              "score": ""
+            },
+            {
+              "home": "Ricky Taylor",
+              "away": "Ewan Mitchinson",
+              "score": "5-4"
+            },
+            {
+              "home": "Adam Caddis",
+              "away": "Jake Turner",
+              "score": "1-5"
+            },
+            {
+              "home": "Mike Drake",
+              "away": "Neil Dickinson",
+              "score": "3-5"
+            },
+            {
+              "home": "Shane Casey",
+              "away": "Martyn Gowing",
+              "score": "5-0"
+            },
+            {
+              "home": "Spencer Blackburn",
+              "away": "Becca Jackson",
+              "score": "5-4"
+            },
+            {
+              "home": "Ian Davidson",
+              "away": "Paul Ruddick",
+              "score": ""
+            },
+            {
+              "home": "Thomas Orzechowski",
+              "away": "Adam Clarke",
+              "score": "0-5"
+            },
+            {
+              "home": "Liam Thorburn",
+              "away": "Andrew McRoy",
+              "score": "5-2"
+            },
+            {
+              "home": "Richard Sharkey",
+              "away": "Kevin Mcmullen",
+              "score": "5-0"
+            },
+            {
+              "home": "Jamie Barbour",
+              "away": "Adam Wharton",
+              "score": ""
+            },
+            {
+              "home": "Mark Graham",
+              "away": "Murray Aitken",
+              "score": ""
+            },
+            {
+              "home": "Josh Corrie",
+              "away": "Ian Dodds",
+              "score": "2-5"
+            },
+            {
+              "home": "Steven Hewitt",
+              "away": "Michael Ratsey",
+              "score": "5-2"
+            },
+            {
+              "home": "Rhys Dean",
+              "away": "Luke Ruddick",
+              "score": "5-1"
+            },
+            {
+              "home": "Amie Russell",
+              "away": "Josh Smith",
+              "score": ""
+            }
+          ]
+        },
+        {
+          "title": "Last 64",
+          "note": "Best of 9 · play by 12 Jan 2027 · mutual contact",
+          "games": [
+            {
+              "home": "Dean Adams",
+              "away": "Richard Sharkey",
+              "score": ""
+            },
+            {
+              "home": "Peter Read",
+              "away": "Winner of 38",
+              "score": ""
+            },
+            {
+              "home": "Craig McDonald",
+              "away": "Winner of 17",
+              "score": ""
+            },
+            {
+              "home": "Kallum Hunt",
+              "away": "Carl Nutt",
+              "score": "5-1"
+            },
+            {
+              "home": "Will Hoodless",
+              "away": "Winner of 6",
+              "score": ""
+            },
+            {
+              "home": "Winner of 29",
+              "away": "Sean Johnston",
+              "score": ""
+            },
+            {
+              "home": "Mike Nixon",
+              "away": "Andrew Corrieri",
+              "score": ""
+            },
+            {
+              "home": "Ricky Taylor",
+              "away": "Liam Cole",
+              "score": "5-0"
+            },
+            {
+              "home": "Dec Britt",
+              "away": "Winner of 3",
+              "score": ""
+            },
+            {
+              "home": "Winner of 1",
+              "away": "Shane Casey",
+              "score": ""
+            },
+            {
+              "home": "Jack Corrieri",
+              "away": "Ian Dodds",
+              "score": ""
+            },
+            {
+              "home": "Tucker Forster",
+              "away": "Tomasz Dylewski",
+              "score": "5-0"
+            },
+            {
+              "home": "Jace Barrett",
+              "away": "Winner of 19",
+              "score": ""
+            },
+            {
+              "home": "Chris Forrester",
+              "away": "Carl McDermott",
+              "score": "5-2"
+            },
+            {
+              "home": "Neil Dickinson",
+              "away": "Rhys Dean",
+              "score": ""
+            },
+            {
+              "home": "Winner of 18",
+              "away": "Dominic Wright",
+              "score": ""
+            },
+            {
+              "home": "Presley Mutumhe",
+              "away": "Steven Hewitt",
+              "score": "5-4"
+            },
+            {
+              "home": "Andy Bell",
+              "away": "Jake Turner",
+              "score": ""
+            },
+            {
+              "home": "Sarah Armstrong",
+              "away": "Adam Bradley",
+              "score": ""
+            },
+            {
+              "home": "Liam Thorburn",
+              "away": "Gerard Barrett",
+              "score": "5-2"
+            },
+            {
+              "home": "Sean Ivison",
+              "away": "Ben Irving",
+              "score": ""
+            },
+            {
+              "home": "Winner of 34",
+              "away": "Brendan Clauge",
+              "score": ""
+            },
+            {
+              "home": "Winner of 23",
+              "away": "Winner of 33",
+              "score": ""
+            },
+            {
+              "home": "Haikal Mandao",
+              "away": "Macca Porter",
+              "score": ""
+            },
+            {
+              "home": "Mike James",
+              "away": "Arran Ewings",
+              "score": ""
+            },
+            {
+              "home": "Thomas Wootten",
+              "away": "Aaron Long",
+              "score": "5-4"
+            },
+            {
+              "home": "Jason Little",
+              "away": "Stuart Krause",
+              "score": "3-5"
+            },
+            {
+              "home": "Mark Knowles",
+              "away": "Martin Hoggarth",
+              "score": ""
+            },
+            {
+              "home": "Kyle Rankine",
+              "away": "Adam Clarke",
+              "score": ""
+            },
+            {
+              "home": "Ben Livesey",
+              "away": "Dan Ivison",
+              "score": ""
+            },
+            {
+              "home": "Spencer Blackburn",
+              "away": "Winner of 10",
+              "score": ""
+            },
+            {
+              "home": "Winner of 12",
+              "away": "Steven Dobson",
+              "score": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Doubles KO",
+      "holder": "Jake Turner & Aaron Long",
+      "rounds": [
+        {
+          "title": "Preliminary round",
+          "note": "Best of 9 · play by 12 Jan 2027 · mutual contact",
+          "games": [
+            {
+              "home": "Dominic Wright/Dean Adams",
+              "away": "Daniel Caine/Andrew Corrieri",
+              "score": ""
+            },
+            {
+              "home": "Carl Watson/Martin Bell",
+              "away": "Jhon Mike Esteban/Haikal Mandao",
+              "score": ""
+            },
+            {
+              "home": "Carl Nutt/Mike Drake",
+              "away": "Rory Brisby/Craig Mcdonald",
+              "score": ""
+            },
+            {
+              "home": "Liam Thorburn/Tucker Forster",
+              "away": "Jason Little/Rhys Dean",
+              "score": ""
+            },
+            {
+              "home": "Carl McDermott/Mike Nixon",
+              "away": "Adam Caddis/Adam Teasdale",
+              "score": ""
+            },
+            {
+              "home": "Mark Knowles/Sean Johnston",
+              "away": "Martyn Gowing/Connor Gowing",
+              "score": ""
+            },
+            {
+              "home": "Daniel Gawith/Jonny Gawith",
+              "away": "Ewan Mitchinson/Martin Hoggarth",
+              "score": ""
+            },
+            {
+              "home": "Ian Davidson/Ben Livesey",
+              "away": "Luke Ruddick/Paul Ruddick",
+              "score": ""
+            },
+            {
+              "home": "Adam Bee/Adam Clarke",
+              "away": "Daniel Dodds/Ian Dodds",
+              "score": ""
+            },
+            {
+              "home": "Steven Hewitt/Stuart Krause",
+              "away": "Richard Lambert/Richard Wakefield",
+              "score": ""
+            },
+            {
+              "home": "Andy Bell/Ben Irving",
+              "away": "Richard Sharkey/Owen Bruce",
+              "score": ""
+            }
+          ]
+        },
+        {
+          "title": "Last 32",
+          "note": "Best of 9 · play by 2 Feb 2027 · mutual contact",
+          "games": [
+            {
+              "home": "Gerard Barrett/Mike James",
+              "away": "Sean Ivison/Dan Ivison",
+              "score": ""
+            },
+            {
+              "home": "WINNER OF A",
+              "away": "Jamie Barbour/Murray Aitken",
+              "score": ""
+            },
+            {
+              "home": "Macca Porter/Josh Smith",
+              "away": "WINNER OF B",
+              "score": ""
+            },
+            {
+              "home": "WINNER OF C",
+              "away": "Kieran Mason/Ryan Mulholland",
+              "score": ""
+            },
+            {
+              "home": "Gary Bauld/Brandon Clague",
+              "away": "WINNER OF D",
+              "score": ""
+            },
+            {
+              "home": "WINNER OF E",
+              "away": "Steven Dobson/Chris Forrester",
+              "score": ""
+            },
+            {
+              "home": "Andrew McRoy/Justin Rome",
+              "away": "WINNER OF F",
+              "score": ""
+            },
+            {
+              "home": "Martin Grant/Michael Ratsey",
+              "away": "Shane Casey/Dec Britt",
+              "score": ""
+            },
+            {
+              "home": "Ken Taylor/Neil Emmerson",
+              "away": "Presley Mutumhe/Aaron Cleasby",
+              "score": ""
+            },
+            {
+              "home": "Thomas Wootten/Lee Blythe",
+              "away": "Tomasz Dylewski/Adam Wharton",
+              "score": ""
+            },
+            {
+              "home": "Trevor Taylor/Liam Cole",
+              "away": "WINNER OF G",
+              "score": ""
+            },
+            {
+              "home": "WINNER OF H",
+              "away": "Aaron Long/Jake Turner",
+              "score": ""
+            },
+            {
+              "home": "Rebecca Jackson/Josh Corrie",
+              "away": "WINNER OF I",
+              "score": ""
+            },
+            {
+              "home": "WINNER OF J",
+              "away": "Jack Henderson/Sam Henderson",
+              "score": ""
+            },
+            {
+              "home": "Spencer Blackburn/Peter Read",
+              "away": "WINNER OF K",
+              "score": ""
+            },
+            {
+              "home": "Aaron Roberts/Arran Ewings",
+              "away": "Kallum Hunt/Ricky Taylor",
+              "score": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

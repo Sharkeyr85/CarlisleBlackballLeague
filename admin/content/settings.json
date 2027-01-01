@@ -1,0 +1,37 @@
+{
+  "season": "2026/27",
+  "last_updated": "15 December 2026",
+  "points_win": 2,
+  "points_draw": 1,
+  "points_loss": 0,
+  "title": "CARLISLE BLACKBALL LEAGUE",
+  "web_address": "www.carlisleblackballleague.com",
+  "facebook_url": "https://www.facebook.com/groups/1841114059333564",
+  "logo": "/img/cbl-logo.png",
+  "header_photo": "/img/hero.jpg",
+  "header_right_logo": "/img/qzone.png",
+  "header_right_logo_alt": "Qzone Pool & Sports Bar",
+  "colours": {
+    "gold": "#aa9550",
+    "gold_text": "#d8c074",
+    "text": "#e2d9ba",
+    "panel": "#5b5b5b",
+    "dark_panel": "#323232",
+    "footer": "#716335"
+  },
+  "font": "Times New Roman",
+  "welcome_heading": "Welcome to CBL",
+  "welcome_text": [
+    "Welcome to Carlisle Blackball League! (CBL)",
+    "Established in 2019.",
+    "Our league includes a Singles KO, Doubles KO, and an Extended Team Knock-Out competition.",
+    "We also promote many competitions throughout the year, including the Qzone Gold/Silver Pool Series and Annual CBL 3-Man Competition.",
+    "It is a friendly league, which caters to players of all levels, from newer players to county players.",
+    "Our league is also currently affiliated to the Cumbria Pool Association."
+  ],
+  "upcoming_heading": "Upcoming Competitions",
+  "upcoming_poster": "/img/registration-2026-27.jpg",
+  "upcoming_poster_alt": "Carlisle Blackball League 2026-2027: team registration open. Tuesday nights, 4-man teams, 7:45pm start, no league fees.",
+  "results_side_logo": "/img/qzone.png",
+  "footer_text": "© 2026/27 Carlisle BlackBall League. Sponsored by Qzone, White Lily Studios, New Golden City and RUN Carlisle"
+}

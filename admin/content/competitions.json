@@ -1,0 +1,121 @@
+{
+  "heading": "Qzone (Gold & Silver) Pool Series",
+  "intro": "Four Sunday qualifying events · 16 players max · all events double eliminator. After four events the top 8 players qualify for Finals Day.",
+  "standings_note": "After 4 events",
+  "gold": [
+    {
+      "name": "Mally Lancaster",
+      "points": 27
+    },
+    {
+      "name": "Dan Caine",
+      "points": 27
+    },
+    {
+      "name": "Jake Turner",
+      "points": 25
+    },
+    {
+      "name": "Kallum Hunt",
+      "points": 23
+    },
+    {
+      "name": "Dean Adams",
+      "points": 22
+    },
+    {
+      "name": "Murray Aitken",
+      "points": 20
+    },
+    {
+      "name": "Richard Sharkey",
+      "points": 14
+    },
+    {
+      "name": "Andy Bell",
+      "points": 13
+    }
+  ],
+  "silver": [
+    {
+      "name": "Tom Wootten",
+      "points": 31
+    },
+    {
+      "name": "Dan Gardner",
+      "points": 27
+    },
+    {
+      "name": "Stuart Krause",
+      "points": 25
+    },
+    {
+      "name": "Ben Livesey",
+      "points": 24
+    },
+    {
+      "name": "Ian Davidson",
+      "points": 21
+    },
+    {
+      "name": "Ben Irving",
+      "points": 17
+    },
+    {
+      "name": "Shane Casey",
+      "points": 16
+    },
+    {
+      "name": "Ken Taylor",
+      "points": 16
+    }
+  ],
+  "points": [
+    {
+      "place": "Winner (+ cash prize)",
+      "points": 10
+    },
+    {
+      "place": "Runner-up (+ cash prize)",
+      "points": 9
+    },
+    {
+      "place": "3rd",
+      "points": 8
+    },
+    {
+      "place": "4th",
+      "points": 7
+    },
+    {
+      "place": "5th (x2)",
+      "points": 6
+    },
+    {
+      "place": "7th (x2)",
+      "points": 4
+    },
+    {
+      "place": "9th (x4)",
+      "points": 2
+    }
+  ],
+  "dates": [
+    {
+      "event": "Event 1",
+      "date": "Sunday 29 March 2026"
+    },
+    {
+      "event": "Event 2",
+      "date": "Sunday 7 June 2026"
+    },
+    {
+      "event": "Event 3",
+      "date": "Sunday 2 August 2026"
+    },
+    {
+      "event": "Event 4",
+      "date": "Sunday 22 November 2026"
+    }
+  ]
+}

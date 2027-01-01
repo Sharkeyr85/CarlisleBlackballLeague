@@ -1,0 +1,30 @@
+{
+  "intro": "A competition designed for those unfortunate enough not to experience the actual event in Blackpool.",
+  "next_event": "July 2027",
+  "next_event_note": "Date to be confirmed",
+  "details": "Team registration is open. Speak to Richard Sharkey or Martyn Gowing for entry details.",
+  "format": [
+    "Groups of 4 teams",
+    "Top 2 teams progress to the Gold half",
+    "Bottom 2 teams drop to the Silver half",
+    "All matches best of 9"
+  ],
+  "champions": [
+    {
+      "year": "2026",
+      "players": "Aaron Long, Carl McDermott, Arran Ewings"
+    },
+    {
+      "year": "2025",
+      "players": "Martyn Gowing, Owen Bruce, Aaron Roberts"
+    },
+    {
+      "year": "2024",
+      "players": "Martyn Gowing, Owen Bruce, Aaron Roberts"
+    },
+    {
+      "year": "2023",
+      "players": "Mark Knowles, Phil Leary, Sean Johnstone"
+    }
+  ]
+}
