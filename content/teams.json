@@ -1,0 +1,68 @@
+{
+  "teams": [
+    {
+      "name": "Qzone Pensioners",
+      "captain": "Mark Knowles"
+    },
+    {
+      "name": "Qzone Whackers",
+      "captain": "Kallum Hunt / Ian Davidson"
+    },
+    {
+      "name": "Qzone Mutants",
+      "captain": "Sean Ivison"
+    },
+    {
+      "name": "DHCC",
+      "captain": "Gary Bauld"
+    },
+    {
+      "name": "Qzone Archers",
+      "captain": "Ken Taylor"
+    },
+    {
+      "name": "Qzone Pirates",
+      "captain": "Steven Hewitt"
+    },
+    {
+      "name": "HCC Cardinals",
+      "captain": "Liam Cole / Trevor Taylor"
+    },
+    {
+      "name": "Qzone Pounders",
+      "captain": "Carl Nutt"
+    },
+    {
+      "name": "Qzone Comets",
+      "captain": "Ewan Mitchinson"
+    },
+    {
+      "name": "Qzone Rocks",
+      "captain": "Thomas Wootten"
+    },
+    {
+      "name": "Qzone Beez",
+      "captain": "Gerard Barrett"
+    },
+    {
+      "name": "Qzone Rattled",
+      "captain": "Andrew McRoy"
+    },
+    {
+      "name": "Qzone Tankers",
+      "captain": "Luke Ruddick"
+    },
+    {
+      "name": "Bar 32",
+      "captain": "Rory Brisby"
+    },
+    {
+      "name": "Qzonians",
+      "captain": "Martyn Gowing"
+    },
+    {
+      "name": "Qzone Squares",
+      "captain": "Richard Sharkey"
+    }
+  ]
+}

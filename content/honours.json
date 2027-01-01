@@ -1,0 +1,91 @@
+{
+  "intro": "Current champions. *The 2020/2021 league finished early due to Covid-19.",
+  "previous_champions": "Qzone Squares",
+  "previous_champions_note": "CBL 2025/26 League and Team KO double winners",
+  "current": [
+    {
+      "title": "CBL League winners",
+      "winner": "Qzone Squares",
+      "photo": ""
+    },
+    {
+      "title": "CBL Team KO winners",
+      "winner": "Qzone Squares",
+      "photo": ""
+    },
+    {
+      "title": "CBL Singles winner",
+      "winner": "Mike Nixon",
+      "photo": ""
+    },
+    {
+      "title": "CBL Doubles winners",
+      "winner": "Jake Turner & Aaron Long",
+      "photo": ""
+    },
+    {
+      "title": "CBL Captains Cup winner",
+      "winner": "Chris Forrester",
+      "photo": ""
+    },
+    {
+      "title": "CBL Player of the Year",
+      "winner": "Ewan Mitchinson",
+      "photo": ""
+    }
+  ],
+  "past": [
+    {
+      "season": "2024/25",
+      "title": "Player of the Year",
+      "winner": "Richard Sharkey",
+      "photo": ""
+    },
+    {
+      "season": "2026",
+      "title": "CBL 3-Man champions",
+      "winner": "Aaron Long, Carl McDermott, Arran Ewings",
+      "photo": ""
+    },
+    {
+      "season": "2025",
+      "title": "CBL 3-Man champions",
+      "winner": "Martyn Gowing, Owen Bruce, Aaron Roberts",
+      "photo": ""
+    },
+    {
+      "season": "2024",
+      "title": "CBL 3-Man champions",
+      "winner": "Martyn Gowing, Owen Bruce, Aaron Roberts",
+      "photo": ""
+    },
+    {
+      "season": "2023",
+      "title": "CBL 3-Man champions",
+      "winner": "Mark Knowles, Phil Leary, Sean Johnstone",
+      "photo": ""
+    }
+  ],
+  "clearances": [
+    {
+      "season": "2026/27",
+      "total": 23
+    },
+    {
+      "season": "2025/26",
+      "total": 90
+    },
+    {
+      "season": "2024/25",
+      "total": 78
+    },
+    {
+      "season": "2024",
+      "total": 48
+    },
+    {
+      "season": "2023",
+      "total": 34
+    }
+  ]
+}

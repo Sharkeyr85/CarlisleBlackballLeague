@@ -1,0 +1,1414 @@
+{
+  "weeks": [
+    {
+      "week": 1,
+      "date": "2026-10-20",
+      "time": "19:45",
+      "games": [
+        {
+          "home": "Qzone Beez",
+          "away": "HCC Cardinals",
+          "score": "9-1"
+        },
+        {
+          "home": "Qzonians",
+          "away": "Qzone Archers",
+          "score": "8-2"
+        },
+        {
+          "home": "Qzone Pirates",
+          "away": "Qzone Pounders",
+          "score": "7-3"
+        },
+        {
+          "home": "Qzone Squares",
+          "away": "Bar 32",
+          "score": "10-0"
+        },
+        {
+          "home": "Qzone Pensioners",
+          "away": "DHCC",
+          "score": "10-0"
+        },
+        {
+          "home": "Qzone Comets",
+          "away": "Qzone Rocks",
+          "score": "2-8"
+        },
+        {
+          "home": "Qzone Whackers",
+          "away": "Qzone Mutants",
+          "score": "7-3"
+        },
+        {
+          "home": "Qzone Rattled",
+          "away": "Qzone Tankers",
+          "score": "6-4"
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "date": "2026-10-27",
+      "time": "19:45",
+      "games": [
+        {
+          "home": "Qzone Archers",
+          "away": "Qzone Beez",
+          "score": "4-6"
+        },
+        {
+          "home": "Qzone Pounders",
+          "away": "HCC Cardinals",
+          "score": "5-5"
+        },
+        {
+          "home": "Bar 32",
+          "away": "Qzonians",
+          "score": "P-P"
+        },
+        {
+          "home": "DHCC",
+          "away": "Qzone Pirates",
+          "score": "3-7"
+        },
+        {
+          "home": "Qzone Rocks",
+          "away": "Qzone Squares",
+          "score": "2-8"
+        },
+        {
+          "home": "Qzone Mutants",
+          "away": "Qzone Pensioners",
+          "score": "4-6"
+        },
+        {
+          "home": "Qzone Tankers",
+          "away": "Qzone Comets",
+          "score": "5-5"
+        },
+        {
+          "home": "Qzone Rattled",
+          "away": "Qzone Whackers",
+          "score": "3-7"
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "date": "2026-11-03",
+      "time": "19:45",
+      "games": [
+        {
+          "home": "Qzone Beez",
+          "away": "Qzone Pounders",
+          "score": "6-4"
+        },
+        {
+          "home": "Qzone Archers",
+          "away": "Bar 32",
+          "score": "6-4"
+        },
+        {
+          "home": "HCC Cardinals",
+          "away": "DHCC",
+          "score": "7-3"
+        },
+        {
+          "home": "Qzonians",
+          "away": "Qzone Rocks",
+          "score": "2-8"
+        },
+        {
+          "home": "Qzone Pirates",
+          "away": "Qzone Mutants",
+          "score": "7-3"
+        },
+        {
+          "home": "Qzone Squares",
+          "away": "Qzone Tankers",
+          "score": "9-1"
+        },
+        {
+          "home": "Qzone Pensioners",
+          "away": "Qzone Rattled",
+          "score": "9-1"
+        },
+        {
+          "home": "Qzone Comets",
+          "away": "Qzone Whackers",
+          "score": "3-7"
+        }
+      ]
+    },
+    {
+      "week": 4,
+      "date": "2026-11-10",
+      "time": "19:45",
+      "games": [
+        {
+          "home": "Bar 32",
+          "away": "Qzone Beez",
+          "score": "4-6"
+        },
+        {
+          "home": "DHCC",
+          "away": "Qzone Pounders",
+          "score": "7-3"
+        },
+        {
+          "home": "Qzone Rocks",
+          "away": "Qzone Archers",
+          "score": "4-6"
+        },
+        {
+          "home": "Qzone Mutants",
+          "away": "HCC Cardinals",
+          "score": "5-5"
+        },
+        {
+          "home": "Qzone Tankers",
+          "away": "Qzonians",
+          "score": "3-7"
+        },
+        {
+          "home": "Qzone Rattled",
+          "away": "Qzone Pirates",
+          "score": "2-8"
+        },
+        {
+          "home": "Qzone Whackers",
+          "away": "Qzone Squares",
+          "score": "4-6"
+        },
+        {
+          "home": "Qzone Comets",
+          "away": "Qzone Pensioners",
+          "score": "3-7"
+        }
+      ]
+    },
+    {
+      "week": 5,
+      "date": "2026-11-17",
+      "time": "19:45",
+      "games": [
+        {
+          "home": "Qzone Beez",
+          "away": "DHCC",
+          "score": "8-2"
+        },
+        {
+          "home": "Bar 32",
+          "away": "Qzone Rocks",
+          "score": "4-6"
+        },
+        {
+          "home": "Qzone Pounders",
+          "away": "Qzone Mutants",
+          "score": "2-8"
+        },
+        {
+          "home": "Qzone Archers",
+          "away": "Qzone Tankers",
+          "score": "7-3"
+        },
+        {
+          "home": "HCC Cardinals",
+          "away": "Qzone Rattled",
+          "score": "6-4"
+        },
+        {
+          "home": "Qzonians",
+          "away": "Qzone Whackers",
+          "score": "4-6"
+        },
+        {
+          "home": "Qzone Pirates",
+          "away": "Qzone Comets",
+          "score": "7-3"
+        },
+        {
+          "home": "Qzone Squares",
+          "away": "Qzone Pensioners",
+          "score": "5-5"
+        }
+      ]
+    },
+    {
+      "week": 6,
+      "date": "2026-12-01",
+      "time": "19:45",
+      "games": [
+        {
+          "home": "Qzone Rocks",
+          "away": "Qzone Beez",
+          "score": "7-3"
+        },
+        {
+          "home": "Qzone Mutants",
+          "away": "DHCC",
+          "score": "8-2"
+        },
+        {
+          "home": "Qzone Tankers",
+          "away": "Bar 32",
+          "score": "5-5"
+        },
+        {
+          "home": "Qzone Rattled",
+          "away": "Qzone Pounders",
+          "score": "4-6"
+        },
+        {
+          "home": "Qzone Whackers",
+          "away": "Qzone Archers",
+          "score": "6-4"
+        },
+        {
+          "home": "Qzone Comets",
+          "away": "HCC Cardinals",
+          "score": "7-3"
+        },
+        {
+          "home": "Qzone Pensioners",
+          "away": "Qzonians",
+          "score": "3-7"
+        },
+        {
+          "home": "Qzone Squares",
+          "away": "Qzone Pirates",
+          "score": "6-4"
+        }
+      ]
+    },
+    {
+      "week": 7,
+      "date": "2026-12-08",
+      "time": "19:45",
+      "games": [
+        {
+          "home": "Qzone Beez",
+          "away": "Qzone Mutants",
+          "score": "6-4"
+        },
+        {
+          "home": "Qzone Rocks",
+          "away": "Qzone Tankers",
+          "score": "7-3"
+        },
+        {
+          "home": "DHCC",
+          "away": "Qzone Rattled",
+          "score": "5-5"
+        },
+        {
+          "home": "Bar 32",
+          "away": "Qzone Whackers",
+          "score": "2-8"
+        },
+        {
+          "home": "Qzone Pounders",
+          "away": "Qzone Comets",
+          "score": "1-9"
+        },
+        {
+          "home": "Qzone Archers",
+          "away": "Qzone Pensioners",
+          "score": "6-4"
+        },
+        {
+          "home": "HCC Cardinals",
+          "away": "Qzone Squares",
+          "score": "P-P"
+        },
+        {
+          "home": "Qzonians",
+          "away": "Qzone Pirates",
+          "score": "7-3"
+        }
+      ]
+    },
+    {
+      "week": 8,
+      "date": "2026-12-15",
+      "time": "19:45",
+      "games": [
+        {
+          "home": "Qzone Tankers",
+          "away": "Qzone Beez",
+          "score": ""
+        },
+        {
+          "home": "Qzone Rattled",
+          "away": "Qzone Mutants",
+          "score": ""
+        },
+        {
+          "home": "Qzone Whackers",
+          "away": "Qzone Rocks",
+          "score": ""
+        },
+        {
+          "home": "Qzone Comets",
+          "away": "DHCC",
+          "score": ""
+        },
+        {
+          "home": "Qzone Pensioners",
+          "away": "Bar 32",
+          "score": ""
+        },
+        {
+          "home": "Qzone Squares",
+          "away": "Qzone Pounders",
+          "score": ""
+        },
+        {
+          "home": "Qzone Pirates",
+          "away": "Qzone Archers",
+          "score": ""
+        },
+        {
+          "home": "Qzonians",
+          "away": "HCC Cardinals",
+          "score": ""
+        }
+      ]
+    },
+    {
+      "week": 9,
+      "date": "2026-12-22",
+      "time": "19:45",
+      "games": [
+        {
+          "home": "Qzone Beez",
+          "away": "Qzone Rattled",
+          "score": ""
+        },
+        {
+          "home": "Qzone Tankers",
+          "away": "Qzone Whackers",
+          "score": ""
+        },
+        {
+          "home": "Qzone Mutants",
+          "away": "Qzone Comets",
+          "score": ""
+        },
+        {
+          "home": "Qzone Rocks",
+          "away": "Qzone Pensioners",
+          "score": ""
+        },
+        {
+          "home": "DHCC",
+          "away": "Qzone Squares",
+          "score": ""
+        },
+        {
+          "home": "Bar 32",
+          "away": "Qzone Pirates",
+          "score": ""
+        },
+        {
+          "home": "Qzone Pounders",
+          "away": "Qzonians",
+          "score": ""
+        },
+        {
+          "home": "Qzone Archers",
+          "away": "HCC Cardinals",
+          "score": ""
+        }
+      ]
+    },
+    {
+      "week": 10,
+      "date": "2027-01-05",
+      "time": "19:45",
+      "games": [
+        {
+          "home": "Qzone Whackers",
+          "away": "Qzone Beez",
+          "score": ""
+        },
+        {
+          "home": "Qzone Comets",
+          "away": "Qzone Rattled",
+          "score": ""
+        },
+        {
+          "home": "Qzone Pensioners",
+          "away": "Qzone Tankers",
+          "score": ""
+        },
+        {
+          "home": "Qzone Squares",
+          "away": "Qzone Mutants",
+          "score": ""
+        },
+        {
+          "home": "Qzone Pirates",
+          "away": "Qzone Rocks",
+          "score": ""
+        },
+        {
+          "home": "Qzonians",
+          "away": "DHCC",
+          "score": ""
+        },
+        {
+          "home": "HCC Cardinals",
+          "away": "Bar 32",
+          "score": ""
+        },
+        {
+          "home": "Qzone Archers",
+          "away": "Qzone Pounders",
+          "score": ""
+        }
+      ]
+    },
+    {
+      "week": 11,
+      "date": "2027-01-19",
+      "time": "19:45",
+      "games": [
+        {
+          "home": "Qzone Beez",
+          "away": "Qzone Comets",
+          "score": ""
+        },
+        {
+          "home": "Qzone Whackers",
+          "away": "Qzone Pensioners",
+          "score": ""
+        },
+        {
+          "home": "Qzone Rattled",
+          "away": "Qzone Squares",
+          "score": ""
+        },
+        {
+          "home": "Qzone Tankers",
+          "away": "Qzone Pirates",
+          "score": ""
+        },
+        {
+          "home": "Qzone Mutants",
+          "away": "Qzonians",
+          "score": ""
+        },
+        {
+          "home": "Qzone Rocks",
+          "away": "HCC Cardinals",
+          "score": ""
+        },
+        {
+          "home": "DHCC",
+          "away": "Qzone Archers",
+          "score": ""
+        },
+        {
+          "home": "Bar 32",
+          "away": "Qzone Pounders",
+          "score": ""
+        }
+      ]
+    },
+    {
+      "week": 12,
+      "date": "2027-01-26",
+      "time": "19:45",
+      "games": [
+        {
+          "home": "Qzone Pensioners",
+          "away": "Qzone Beez",
+          "score": ""
+        },
+        {
+          "home": "Qzone Squares",
+          "away": "Qzone Comets",
+          "score": ""
+        },
+        {
+          "home": "Qzone Pirates",
+          "away": "Qzone Whackers",
+          "score": ""
+        },
+        {
+          "home": "Qzonians",
+          "away": "Qzone Rattled",
+          "score": ""
+        },
+        {
+          "home": "HCC Cardinals",
+          "away": "Qzone Tankers",
+          "score": ""
+        },
+        {
+          "home": "Qzone Archers",
+          "away": "Qzone Mutants",
+          "score": ""
+        },
+        {
+          "home": "Qzone Pounders",
+          "away": "Qzone Rocks",
+          "score": ""
+        },
+        {
+          "home": "Bar 32",
+          "away": "DHCC",
+          "score": ""
+        }
+      ]
+    },
+    {
+      "week": 13,
+      "date": "2027-02-02",
+      "time": "19:45",
+      "games": [
+        {
+          "home": "Qzone Beez",
+          "away": "Qzone Squares",
+          "score": ""
+        },
+        {
+          "home": "Qzone Pensioners",
+          "away": "Qzone Pirates",
+          "score": ""
+        },
+        {
+          "home": "Qzone Comets",
+          "away": "Qzonians",
+          "score": ""
+        },
+        {
+          "home": "Qzone Whackers",
+          "away": "HCC Cardinals",
+          "score": ""
+        },
+        {
+          "home": "Qzone Rattled",
+          "away": "Qzone Archers",
+          "score": ""
+        },
+        {
+          "home": "Qzone Tankers",
+          "away": "Qzone Pounders",
+          "score": ""
+        },
+        {
+          "home": "Qzone Mutants",
+          "away": "Bar 32",
+          "score": ""
+        },
+        {
+          "home": "Qzone Rocks",
+          "away": "DHCC",
+          "score": ""
+        }
+      ]
+    },
+    {
+      "week": 14,
+      "date": "2027-02-09",
+      "time": "19:45",
+      "games": [
+        {
+          "home": "Qzone Pirates",
+          "away": "Qzone Beez",
+          "score": ""
+        },
+        {
+          "home": "Qzonians",
+          "away": "Qzone Squares",
+          "score": ""
+        },
+        {
+          "home": "HCC Cardinals",
+          "away": "Qzone Pensioners",
+          "score": ""
+        },
+        {
+          "home": "Qzone Archers",
+          "away": "Qzone Comets",
+          "score": ""
+        },
+        {
+          "home": "Qzone Pounders",
+          "away": "Qzone Whackers",
+          "score": ""
+        },
+        {
+          "home": "Bar 32",
+          "away": "Qzone Rattled",
+          "score": ""
+        },
+        {
+          "home": "DHCC",
+          "away": "Qzone Tankers",
+          "score": ""
+        },
+        {
+          "home": "Qzone Rocks",
+          "away": "Qzone Mutants",
+          "score": ""
+        }
+      ]
+    },
+    {
+      "week": 15,
+      "date": "2027-02-16",
+      "time": "19:45",
+      "games": [
+        {
+          "home": "Qzone Beez",
+          "away": "Qzonians",
+          "score": ""
+        },
+        {
+          "home": "Qzone Pirates",
+          "away": "HCC Cardinals",
+          "score": ""
+        },
+        {
+          "home": "Qzone Squares",
+          "away": "Qzone Archers",
+          "score": ""
+        },
+        {
+          "home": "Qzone Pensioners",
+          "away": "Qzone Pounders",
+          "score": ""
+        },
+        {
+          "home": "Qzone Comets",
+          "away": "Bar 32",
+          "score": ""
+        },
+        {
+          "home": "Qzone Whackers",
+          "away": "DHCC",
+          "score": ""
+        },
+        {
+          "home": "Qzone Rattled",
+          "away": "Qzone Rocks",
+          "score": ""
+        },
+        {
+          "home": "Qzone Tankers",
+          "away": "Qzone Mutants",
+          "score": ""
+        }
+      ]
+    },
+    {
+      "week": 16,
+      "date": "2027-03-02",
+      "time": "19:45",
+      "games": [
+        {
+          "home": "HCC Cardinals",
+          "away": "Qzone Beez",
+          "score": ""
+        },
+        {
+          "home": "Qzone Archers",
+          "away": "Qzonians",
+          "score": ""
+        },
+        {
+          "home": "Qzone Pounders",
+          "away": "Qzone Pirates",
+          "score": ""
+        },
+        {
+          "home": "Bar 32",
+          "away": "Qzone Squares",
+          "score": ""
+        },
+        {
+          "home": "DHCC",
+          "away": "Qzone Pensioners",
+          "score": ""
+        },
+        {
+          "home": "Qzone Rocks",
+          "away": "Qzone Comets",
+          "score": ""
+        },
+        {
+          "home": "Qzone Mutants",
+          "away": "Qzone Whackers",
+          "score": ""
+        },
+        {
+          "home": "Qzone Tankers",
+          "away": "Qzone Rattled",
+          "score": ""
+        }
+      ]
+    },
+    {
+      "week": 17,
+      "date": "2027-03-09",
+      "time": "19:45",
+      "games": [
+        {
+          "home": "Qzone Beez",
+          "away": "Qzone Archers",
+          "score": ""
+        },
+        {
+          "home": "HCC Cardinals",
+          "away": "Qzone Pounders",
+          "score": ""
+        },
+        {
+          "home": "Qzonians",
+          "away": "Bar 32",
+          "score": ""
+        },
+        {
+          "home": "Qzone Pirates",
+          "away": "DHCC",
+          "score": ""
+        },
+        {
+          "home": "Qzone Squares",
+          "away": "Qzone Rocks",
+          "score": ""
+        },
+        {
+          "home": "Qzone Pensioners",
+          "away": "Qzone Mutants",
+          "score": ""
+        },
+        {
+          "home": "Qzone Comets",
+          "away": "Qzone Tankers",
+          "score": ""
+        },
+        {
+          "home": "Qzone Whackers",
+          "away": "Qzone Rattled",
+          "score": ""
+        }
+      ]
+    },
+    {
+      "week": 18,
+      "date": "2027-03-16",
+      "time": "19:45",
+      "games": [
+        {
+          "home": "Qzone Pounders",
+          "away": "Qzone Beez",
+          "score": ""
+        },
+        {
+          "home": "Bar 32",
+          "away": "Qzone Archers",
+          "score": ""
+        },
+        {
+          "home": "DHCC",
+          "away": "HCC Cardinals",
+          "score": ""
+        },
+        {
+          "home": "Qzone Rocks",
+          "away": "Qzonians",
+          "score": ""
+        },
+        {
+          "home": "Qzone Mutants",
+          "away": "Qzone Pirates",
+          "score": ""
+        },
+        {
+          "home": "Qzone Tankers",
+          "away": "Qzone Squares",
+          "score": ""
+        },
+        {
+          "home": "Qzone Rattled",
+          "away": "Qzone Pensioners",
+          "score": ""
+        },
+        {
+          "home": "Qzone Whackers",
+          "away": "Qzone Comets",
+          "score": ""
+        }
+      ]
+    },
+    {
+      "week": 19,
+      "date": "2027-03-23",
+      "time": "19:45",
+      "games": [
+        {
+          "home": "Qzone Beez",
+          "away": "Bar 32",
+          "score": ""
+        },
+        {
+          "home": "Qzone Pounders",
+          "away": "DHCC",
+          "score": ""
+        },
+        {
+          "home": "Qzone Archers",
+          "away": "Qzone Rocks",
+          "score": ""
+        },
+        {
+          "home": "HCC Cardinals",
+          "away": "Qzone Mutants",
+          "score": ""
+        },
+        {
+          "home": "Qzonians",
+          "away": "Qzone Tankers",
+          "score": ""
+        },
+        {
+          "home": "Qzone Pirates",
+          "away": "Qzone Rattled",
+          "score": ""
+        },
+        {
+          "home": "Qzone Squares",
+          "away": "Qzone Whackers",
+          "score": ""
+        },
+        {
+          "home": "Qzone Pensioners",
+          "away": "Qzone Comets",
+          "score": ""
+        }
+      ]
+    },
+    {
+      "week": 20,
+      "date": "2027-03-30",
+      "time": "19:45",
+      "games": [
+        {
+          "home": "DHCC",
+          "away": "Qzone Beez",
+          "score": ""
+        },
+        {
+          "home": "Qzone Rocks",
+          "away": "Bar 32",
+          "score": ""
+        },
+        {
+          "home": "Qzone Mutants",
+          "away": "Qzone Pounders",
+          "score": ""
+        },
+        {
+          "home": "Qzone Tankers",
+          "away": "Qzone Archers",
+          "score": ""
+        },
+        {
+          "home": "Qzone Rattled",
+          "away": "HCC Cardinals",
+          "score": ""
+        },
+        {
+          "home": "Qzone Whackers",
+          "away": "Qzonians",
+          "score": ""
+        },
+        {
+          "home": "Qzone Comets",
+          "away": "Qzone Pirates",
+          "score": ""
+        },
+        {
+          "home": "Qzone Pensioners",
+          "away": "Qzone Squares",
+          "score": ""
+        }
+      ]
+    },
+    {
+      "week": 21,
+      "date": "2027-04-13",
+      "time": "19:45",
+      "games": [
+        {
+          "home": "Qzone Beez",
+          "away": "Qzone Rocks",
+          "score": ""
+        },
+        {
+          "home": "DHCC",
+          "away": "Qzone Mutants",
+          "score": ""
+        },
+        {
+          "home": "Bar 32",
+          "away": "Qzone Tankers",
+          "score": ""
+        },
+        {
+          "home": "Qzone Pounders",
+          "away": "Qzone Rattled",
+          "score": ""
+        },
+        {
+          "home": "Qzone Archers",
+          "away": "Qzone Whackers",
+          "score": ""
+        },
+        {
+          "home": "HCC Cardinals",
+          "away": "Qzone Comets",
+          "score": ""
+        },
+        {
+          "home": "Qzonians",
+          "away": "Qzone Pensioners",
+          "score": ""
+        },
+        {
+          "home": "Qzone Pirates",
+          "away": "Qzone Squares",
+          "score": ""
+        }
+      ]
+    },
+    {
+      "week": 22,
+      "date": "2027-04-20",
+      "time": "19:45",
+      "games": [
+        {
+          "home": "Qzone Mutants",
+          "away": "Qzone Beez",
+          "score": ""
+        },
+        {
+          "home": "Qzone Tankers",
+          "away": "Qzone Rocks",
+          "score": ""
+        },
+        {
+          "home": "Qzone Rattled",
+          "away": "DHCC",
+          "score": ""
+        },
+        {
+          "home": "Qzone Whackers",
+          "away": "Bar 32",
+          "score": ""
+        },
+        {
+          "home": "Qzone Comets",
+          "away": "Qzone Pounders",
+          "score": ""
+        },
+        {
+          "home": "Qzone Pensioners",
+          "away": "Qzone Archers",
+          "score": ""
+        },
+        {
+          "home": "Qzone Squares",
+          "away": "HCC Cardinals",
+          "score": ""
+        },
+        {
+          "home": "Qzone Pirates",
+          "away": "Qzonians",
+          "score": ""
+        }
+      ]
+    },
+    {
+      "week": 23,
+      "date": "2027-04-27",
+      "time": "19:45",
+      "games": [
+        {
+          "home": "Qzone Beez",
+          "away": "Qzone Tankers",
+          "score": ""
+        },
+        {
+          "home": "Qzone Mutants",
+          "away": "Qzone Rattled",
+          "score": ""
+        },
+        {
+          "home": "Qzone Rocks",
+          "away": "Qzone Whackers",
+          "score": ""
+        },
+        {
+          "home": "DHCC",
+          "away": "Qzone Comets",
+          "score": ""
+        },
+        {
+          "home": "Bar 32",
+          "away": "Qzone Pensioners",
+          "score": ""
+        },
+        {
+          "home": "Qzone Pounders",
+          "away": "Qzone Squares",
+          "score": ""
+        },
+        {
+          "home": "Qzone Archers",
+          "away": "Qzone Pirates",
+          "score": ""
+        },
+        {
+          "home": "HCC Cardinals",
+          "away": "Qzonians",
+          "score": ""
+        }
+      ]
+    },
+    {
+      "week": 24,
+      "date": "2027-05-04",
+      "time": "19:45",
+      "games": [
+        {
+          "home": "Qzone Rattled",
+          "away": "Qzone Beez",
+          "score": ""
+        },
+        {
+          "home": "Qzone Whackers",
+          "away": "Qzone Tankers",
+          "score": ""
+        },
+        {
+          "home": "Qzone Comets",
+          "away": "Qzone Mutants",
+          "score": ""
+        },
+        {
+          "home": "Qzone Pensioners",
+          "away": "Qzone Rocks",
+          "score": ""
+        },
+        {
+          "home": "Qzone Squares",
+          "away": "DHCC",
+          "score": ""
+        },
+        {
+          "home": "Qzone Pirates",
+          "away": "Bar 32",
+          "score": ""
+        },
+        {
+          "home": "Qzonians",
+          "away": "Qzone Pounders",
+          "score": ""
+        },
+        {
+          "home": "HCC Cardinals",
+          "away": "Qzone Archers",
+          "score": ""
+        }
+      ]
+    },
+    {
+      "week": 25,
+      "date": "2027-05-11",
+      "time": "19:45",
+      "games": [
+        {
+          "home": "Qzone Beez",
+          "away": "Qzone Whackers",
+          "score": ""
+        },
+        {
+          "home": "Qzone Rattled",
+          "away": "Qzone Comets",
+          "score": ""
+        },
+        {
+          "home": "Qzone Tankers",
+          "away": "Qzone Pensioners",
+          "score": ""
+        },
+        {
+          "home": "Qzone Mutants",
+          "away": "Qzone Squares",
+          "score": ""
+        },
+        {
+          "home": "Qzone Rocks",
+          "away": "Qzone Pirates",
+          "score": ""
+        },
+        {
+          "home": "DHCC",
+          "away": "Qzonians",
+          "score": ""
+        },
+        {
+          "home": "Bar 32",
+          "away": "HCC Cardinals",
+          "score": ""
+        },
+        {
+          "home": "Qzone Pounders",
+          "away": "Qzone Archers",
+          "score": ""
+        }
+      ]
+    },
+    {
+      "week": 26,
+      "date": "2027-05-25",
+      "time": "19:45",
+      "games": [
+        {
+          "home": "Qzone Comets",
+          "away": "Qzone Beez",
+          "score": ""
+        },
+        {
+          "home": "Qzone Pensioners",
+          "away": "Qzone Whackers",
+          "score": ""
+        },
+        {
+          "home": "Qzone Squares",
+          "away": "Qzone Rattled",
+          "score": ""
+        },
+        {
+          "home": "Qzone Pirates",
+          "away": "Qzone Tankers",
+          "score": ""
+        },
+        {
+          "home": "Qzonians",
+          "away": "Qzone Mutants",
+          "score": ""
+        },
+        {
+          "home": "HCC Cardinals",
+          "away": "Qzone Rocks",
+          "score": ""
+        },
+        {
+          "home": "Qzone Archers",
+          "away": "DHCC",
+          "score": ""
+        },
+        {
+          "home": "Qzone Pounders",
+          "away": "Bar 32",
+          "score": ""
+        }
+      ]
+    },
+    {
+      "week": 27,
+      "date": "2027-06-01",
+      "time": "19:45",
+      "games": [
+        {
+          "home": "Qzone Beez",
+          "away": "Qzone Pensioners",
+          "score": ""
+        },
+        {
+          "home": "Qzone Comets",
+          "away": "Qzone Squares",
+          "score": ""
+        },
+        {
+          "home": "Qzone Whackers",
+          "away": "Qzone Pirates",
+          "score": ""
+        },
+        {
+          "home": "Qzone Rattled",
+          "away": "Qzonians",
+          "score": ""
+        },
+        {
+          "home": "Qzone Tankers",
+          "away": "HCC Cardinals",
+          "score": ""
+        },
+        {
+          "home": "Qzone Mutants",
+          "away": "Qzone Archers",
+          "score": ""
+        },
+        {
+          "home": "Qzone Rocks",
+          "away": "Qzone Pounders",
+          "score": ""
+        },
+        {
+          "home": "DHCC",
+          "away": "Bar 32",
+          "score": ""
+        }
+      ]
+    },
+    {
+      "week": 28,
+      "date": "2027-06-08",
+      "time": "19:45",
+      "games": [
+        {
+          "home": "Qzone Squares",
+          "away": "Qzone Beez",
+          "score": ""
+        },
+        {
+          "home": "Qzone Pirates",
+          "away": "Qzone Pensioners",
+          "score": ""
+        },
+        {
+          "home": "Qzonians",
+          "away": "Qzone Comets",
+          "score": ""
+        },
+        {
+          "home": "HCC Cardinals",
+          "away": "Qzone Whackers",
+          "score": ""
+        },
+        {
+          "home": "Qzone Archers",
+          "away": "Qzone Rattled",
+          "score": ""
+        },
+        {
+          "home": "Qzone Pounders",
+          "away": "Qzone Tankers",
+          "score": ""
+        },
+        {
+          "home": "Bar 32",
+          "away": "Qzone Mutants",
+          "score": ""
+        },
+        {
+          "home": "DHCC",
+          "away": "Qzone Rocks",
+          "score": ""
+        }
+      ]
+    },
+    {
+      "week": 29,
+      "date": "2027-06-15",
+      "time": "19:45",
+      "games": [
+        {
+          "home": "Qzone Beez",
+          "away": "Qzone Pirates",
+          "score": ""
+        },
+        {
+          "home": "Qzone Squares",
+          "away": "Qzonians",
+          "score": ""
+        },
+        {
+          "home": "Qzone Pensioners",
+          "away": "HCC Cardinals",
+          "score": ""
+        },
+        {
+          "home": "Qzone Comets",
+          "away": "Qzone Archers",
+          "score": ""
+        },
+        {
+          "home": "Qzone Whackers",
+          "away": "Qzone Pounders",
+          "score": ""
+        },
+        {
+          "home": "Qzone Rattled",
+          "away": "Bar 32",
+          "score": ""
+        },
+        {
+          "home": "Qzone Tankers",
+          "away": "DHCC",
+          "score": ""
+        },
+        {
+          "home": "Qzone Mutants",
+          "away": "Qzone Rocks",
+          "score": ""
+        }
+      ]
+    },
+    {
+      "week": 30,
+      "date": "2027-06-22",
+      "time": "19:45",
+      "games": [
+        {
+          "home": "Qzonians",
+          "away": "Qzone Beez",
+          "score": ""
+        },
+        {
+          "home": "HCC Cardinals",
+          "away": "Qzone Pirates",
+          "score": ""
+        },
+        {
+          "home": "Qzone Archers",
+          "away": "Qzone Squares",
+          "score": ""
+        },
+        {
+          "home": "Qzone Pounders",
+          "away": "Qzone Pensioners",
+          "score": ""
+        },
+        {
+          "home": "Bar 32",
+          "away": "Qzone Comets",
+          "score": ""
+        },
+        {
+          "home": "DHCC",
+          "away": "Qzone Whackers",
+          "score": ""
+        },
+        {
+          "home": "Qzone Rocks",
+          "away": "Qzone Rattled",
+          "score": ""
+        },
+        {
+          "home": "Qzone Mutants",
+          "away": "Qzone Tankers",
+          "score": ""
+        }
+      ]
+    }
+  ]
+}
